@@ -1,0 +1,14 @@
+{
+  "name": "restful-booker-api-tests",
+  "version": "1.0.0",
+  "description": "Postman/Newman API test suite for restful-booker: auth, full booking lifecycle, negative cases",
+  "private": true,
+  "scripts": {
+    "test": "newman run restful-booker.postman_collection.json -e restful-booker.postman_environment.json -r cli,htmlextra --reporter-htmlextra-export reports/run-report.html",
+    "test:json": "newman run restful-booker.postman_collection.json -e restful-booker.postman_environment.json -r cli,json --reporter-json-export reports/run-report.json"
+  },
+  "devDependencies": {
+    "newman": "^6.2.1",
+    "newman-reporter-htmlextra": "^1.23.1"
+  }
+}
